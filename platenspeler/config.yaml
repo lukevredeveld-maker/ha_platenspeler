@@ -1,0 +1,15 @@
+name: Platenspeler
+version: "1.0.0"
+slug: platenspeler
+description: Numark TTUSB als Icecast-stream (MP3 320 kbps) op poort 8000
+arch: [aarch64]
+startup: application
+boot: auto
+init: false
+audio: true
+ports:
+  8000/tcp: 8000
+options:
+  bron: alsa_input.usb-Burr-Brown_from_TI_USB_Audio_CODEC-00.analog-stereo
+schema:
+  bron: str
